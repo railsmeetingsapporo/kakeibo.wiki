@@ -1,1 +1,3 @@
-Welcome to the kakeibo wiki!
+設計メモ
+====
+[[20150415-Receipt-model]]
